@@ -4,4 +4,4 @@
 
 Saiba mais:
 
-1. Descrição do projeto
+1. [Descrição do projeto](https://github.com/giovanacassias/dolera/wiki/Descri%C3%A7%C3%A3o-do-projeto)
