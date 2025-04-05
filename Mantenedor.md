@@ -1,4 +1,4 @@
 # Giovana Cassias Pereira
 
-**Criadora e mantenedora do projeto Dolera.**
-_Aluna de TSI da UTFPR Guarapuava._
+Criadora e mantenedora do projeto Dolera. 
+Aluna de TSI da UTFPR Guarapuava. 
