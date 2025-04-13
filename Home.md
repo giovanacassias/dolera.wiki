@@ -5,3 +5,4 @@
 Saiba mais:
 
 1. [Descrição do projeto](https://github.com/giovanacassias/dolera/wiki/Descri%C3%A7%C3%A3o-do-projeto)
+2. [Diagrama de atividades](https://github.com/giovanacassias/dolera/wiki/Diagrama-de-atividades)
