@@ -4,7 +4,7 @@
 
 Saiba mais:
 
-1. [Descrição do projeto](https://github.com/giovanacassias/dolera/wiki/Descri%C3%A7%C3%A3o-do-projeto)
+1. [Descrição do projeto](https://github.com/giovanacassias/dolera/wiki/1-%E2%80%90-Descri%C3%A7%C3%A3o-do-projeto)
 2. [Diagrama de atividades](https://github.com/giovanacassias/dolera/wiki/Diagrama-de-atividades)
 3. [Modelagem do banco de dados](https://github.com/giovanacassias/dolera/wiki/3-%E2%80%90-Modelagem-do-banco-de-dados)
 4. [Autenticação e área restrita](https://github.com/giovanacassias/dolera/wiki/4-%E2%80%90-Autentica%C3%A7%C3%A3o-e-%C3%A1rea-restrita)
