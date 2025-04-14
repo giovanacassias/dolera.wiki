@@ -10,5 +10,5 @@
 ![Atividade 2](https://res.cloudinary.com/ddb437lsi/image/upload/v1744597516/diagrama-atividade2.svg)
 
 
-### FINALIZANDO UMA VIAGEM
+### Publicando uma viagem finalizada
 
