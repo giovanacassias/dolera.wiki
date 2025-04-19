@@ -5,7 +5,7 @@ O Dolera tem como foco três funcionalidades principais: a criação de viagens,
 
 ### 1. Cadastrando uma nova viagem
 
-<img src="https://res.cloudinary.com/ddb437lsi/image/upload/v1745027853/diagrama-1.jpg" width="900"/>
+<img src="https://res.cloudinary.com/ddb437lsi/image/upload/v1745091117/atividade-1-new.jpg" width="900"/>
 
 ### 2. Adicionando uma nova despesa a uma viagem
 
