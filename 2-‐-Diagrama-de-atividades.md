@@ -1,14 +1,16 @@
 ## Vídeo
 
-### Criando uma nova viagem
+## Sobre as atividades
+O Dolera tem como foco três funcionalidades principais: a criação de viagens, o registro de despesas associadas e a visualização completa das despesas de cada viagem.
 
-![Atividade 1](https://res.cloudinary.com/ddb437lsi/image/upload/v1744597212/diagrama-atividade1.svg)
+### 1. Cadastrando uma nova viagem
 
+<img src="https://res.cloudinary.com/ddb437lsi/image/upload/v1745027853/diagrama-1.jpg" width="900"/>
 
-### Adicionando uma nova despesa à viagem atual
+### 2. Adicionando uma nova despesa a uma viagem
 
-![Atividade 2](https://res.cloudinary.com/ddb437lsi/image/upload/v1744597516/diagrama-atividade2.svg)
+<img src="https://res.cloudinary.com/ddb437lsi/image/upload/v1745027870/diagrama-2.jpg" width="900"/>
 
+### 3. Visualizando e gerando relatório de gastos de uma viagem
 
-### Publicando uma viagem finalizada
-
+<img src="https://res.cloudinary.com/ddb437lsi/image/upload/v1745027885/diagrama-3.jpg" width="900"/>
