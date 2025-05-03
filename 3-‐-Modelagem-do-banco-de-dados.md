@@ -7,7 +7,7 @@ As tabelas modeladas permitem a realização das seguintes atividades:
 * **Cadastro de nova despesa**
 * **Visualização de relatórios**
 
-<img src="https://res.cloudinary.com/ddb437lsi/image/upload/v1746306459/modelagem-banco-dolera.jpg" width="700"/>
+<img src="https://res.cloudinary.com/ddb437lsi/image/upload/v1746313420/dolera-tabelas.jpg" width="700"/>
 
 ### Competude dos requisitos
 As tabelas modeladas para o sistema visam atender os seguintes requisitos:
@@ -30,5 +30,5 @@ O projeto terá os seguintes campos, conforme referenciado na imagem - _tabela e
 * **campos de opções múltiplas**: checkbox;
 * **escolha única**: radio;
 
-<img src="https://res.cloudinary.com/ddb437lsi/image/upload/v1746305779/tipos-de-dados2.svg" width="700"/>
+<img src="https://res.cloudinary.com/ddb437lsi/image/upload/v1746312758/tipos-de-dados3.svg" width="700"/>
 
